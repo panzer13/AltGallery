@@ -1,0 +1,51 @@
+name: Build and deploy GitHub Pages
+
+# The page is a static build of all-apps.json (see tools/build_site.py); the
+# images it displays are copied beside it into _site/media/.
+# The update workflow calls this as a reusable workflow, so its commit check
+# stays pending until the page has been built and deployed. It can also be run
+# manually when a standalone Pages deployment is needed.
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # The update job may have pushed generated sources after this run started.
+          ref: ${{ github.ref_name }}
+
+      # build_site.py is a uv script: its inline PEP 723 metadata names Pillow,
+      # so uv installs it into a cached environment on the first run.
+      - uses: astral-sh/setup-uv@v7
+
+      - name: Build the page
+        run: |
+          uv run tools/build_site.py
+          rm -f _site/preview.html
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

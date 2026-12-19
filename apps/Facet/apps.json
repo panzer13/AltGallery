@@ -1,0 +1,43 @@
+{
+  "name": "Facet",
+  "subtitle": "Facet AltStore source by AltGallery & AltGen",
+  "description": "Auto-updated AltStore source for Facet",
+  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
+  "website": "https://github.com/huami1314/Facet",
+  "tintColor": "#1C1C1E",
+  "apps": [
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huamidev",
+      "subtitle": "Customize Apple Wallet card faces, app icons and iOS system features",
+      "localizedDescription": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
+      "tintColor": "#1C1C1E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.huami.facet",
+      "title": "Facet 0.2.5 · 16 Dec 2026",
+      "identifier": "Facet-release-v0.2.5",
+      "caption": "Facet 0.2.5 is available.",
+      "date": "2026-12-16T08:44:08Z",
+      "tintColor": "#1C1C1E",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.2.5"
+    }
+  ]
+}

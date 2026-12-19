@@ -1,0 +1,52 @@
+{
+  "name": "PixAP",
+  "subtitle": "PixAP AltStore source by AltGallery & AltGen",
+  "description": "Auto-updated AltStore source for PixAP",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+  "website": "https://github.com/Duke486/PixAP",
+  "tintColor": "#42A5F5",
+  "apps": [
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
+      "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-03-search.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-04-ranking.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-05-profile.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
+      ],
+      "tintColor": "#42A5F5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2026-12-14T13:43:36Z",
+          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n小版本修复与流畅度优化。\n\n- 修复历史记录收藏状态在重启或刷新后可能不同步的问题，并完善多账号切换隔离。\n- 修复从历史记录等入口进入作品详情页时偶尔不在页顶的问题。\n- 优化网络请求、动图播放与图片加载的稳定性及整体流畅度。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+          "size": 16942510,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.duke486.pixez.ipad",
+      "title": "PixAP 2.4.1 · 14 Dec 2026",
+      "identifier": "PixAP-release-v2.4.1",
+      "caption": "PixAP 2.4.1 is available.",
+      "date": "2026-12-14T13:43:36Z",
+      "tintColor": "#42A5F5",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Duke486/PixAP/releases/tag/v2.4.1"
+    }
+  ]
+}

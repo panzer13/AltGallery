@@ -9,27 +9,27 @@ repo = "singleton-altman/MoviePilotLite"
 name = "MoviePilotLite"
 subtitle = "MoviePilotLite AltStore source by AltGallery & AltGen"
 description = "Auto-updated AltStore source for MoviePilotLite"
-icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.png"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp"
 website = "https://github.com/singleton-altman/MoviePilotLite"
-tint_color = "#8050F0"
+tint_color = "#8040C0"
 
 [app]
 name = "MoviePilotLite"
 bundle_identifier = "com.altman.moviepilot"
+category = "entertainment"
 developer_name = "singleton-altman"
 subtitle = "MoviePilot 移动端，基于 Flutter 实现"
 description = "基于 MoviePilot 的 Flutter 跨端客户端，对接 MoviePilot v2 API，在手机上完成订阅、搜索、下载、整理与系统运维等常用操作。"
-icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.png"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp"
 screenshots = [
-  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/home.png",
-  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/recommend.png",
-  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/explorer.png",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/home.webp",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/recommend.webp",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/explorer.webp",
 ]
-tint_color = "#8050F0"
+tint_color = "#8040C0"
 min_os_version = "15.0"
 
 [versions]
-strip_v_prefix = true
 include_prereleases = false
 # Three historical ipa naming schemes: ios-v<version>-<date>.ipa (recent),
 # app-unsigned.ipa (older v<version>-ios-<date> tags). The transitional
@@ -38,12 +38,12 @@ asset_pattern = "(ios-.*|app-unsigned)\\.ipa$"
 # Tags are like release-v1.2.3-2026-08-21; extract the clean semver (1.2.3)
 # from the release name (v1.2.3-2026-08-21).
 version_source = "release"
-version_pattern = "v?(\\d+\\.\\d+\\.\\d+)"
+version_pattern = "v?(\\d+\\.\\d+(?:\\.\\d+)?)"
 
 [news]
 title_template = "{name} {version} · {date}"
 # shared promo image rendered by tools/render_news.py
-image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/news.png"
+image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/news.webp"
 
 [output]
 path = "apps.json"

@@ -1,12 +1,12 @@
-name: Update apps.json and all-apps.json
+name: Update app sources and deploy GitHub Pages
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
       skip_failures:
-        description: 'Skip apps whose repo fails (404/renamed) instead of failing the whole run'
+        description: "Skip apps whose repo fails (404/renamed) instead of failing the whole run"
         type: boolean
         default: false
   push:
@@ -14,20 +14,32 @@ on:
       - master
 
 permissions:
-  contents: write
+  contents: read
+
+# One run at a time
+concurrency:
+  group: update-sources
+  cancel-in-progress: false
 
 jobs:
   update:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
+    outputs:
+      failed_app: ${{ steps.update.outputs.failed_app }}
+      failed_repo: ${{ steps.update.outputs.failed_repo }}
     steps:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
-      # update.sh uses `uvx altgen`
+      # update.sh uses `uvx altgen`, and the tools/*.py scripts are uv scripts
+      # (their inline PEP 723 metadata covers their dependencies).
       - uses: astral-sh/setup-uv@v7
 
       - name: Run update.sh
+        id: update
         run: ./update.sh
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -42,7 +54,7 @@ jobs:
           set -euo pipefail
           shopt -s nullglob
           for source in apps/*/apps.json; do
-            python3 tools/make_proxy.py "$source" "${source%/apps.json}/apps-proxy.json"
+            uv run tools/make_proxy.py "$source" "${source%/apps.json}/apps-proxy.json"
           done
 
       # Mirror of all-apps.json for users who cannot reach GitHub: the raw
@@ -51,7 +63,7 @@ jobs:
       # the website stay plain GitHub URLs. Regenerated from scratch on every
       # run, so it always matches the source generated above.
       - name: Generate all-apps-proxy.json
-        run: python3 tools/make_proxy.py all-apps.json all-apps-proxy.json
+        run: uv run tools/make_proxy.py all-apps.json all-apps-proxy.json
 
       # Generated app sources and proxy mirrors are gitignored, so
       # `git add -A` won't pick them up. Stage them explicitly (force) so the
@@ -77,3 +89,44 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: update app sources and proxy mirrors"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  # Keep the commit check pending until the generated catalog is deployed.
+  pages:
+    name: Build and deploy GitHub Pages
+    needs: update
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+
+  notify:
+    needs: update
+    if: failure()
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Create issue for failed update
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FAILED_APP: ${{ needs.update.outputs.failed_app }}
+          FAILED_REPO: ${{ needs.update.outputs.failed_repo }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          title="[CI] Update workflow failed"
+          open_issue="$(gh issue list --repo "$GH_REPO" --state open --limit 1000 --json number,title --jq '[.[] | select(.title == "[CI] Update workflow failed") | .number] | first // empty')"
+          if [[ -n "$open_issue" ]]; then
+            echo "Issue #$open_issue is already open; not creating a duplicate."
+            exit 0
+          fi
+
+          app="${FAILED_APP:-unknown; see workflow log}"
+          repo="unknown; see workflow log"
+          if [[ -n "${FAILED_REPO:-}" ]]; then
+            repo="https://github.com/$FAILED_REPO"
+          fi
+          body="$(printf 'The update workflow failed.\n\nFailed app (when identifiable): %s\nGitHub repo: %s\n\nWorkflow run: %s' "$app" "$repo" "$RUN_URL")"
+          gh issue create --repo "$GH_REPO" --title "$title" --body "$body"

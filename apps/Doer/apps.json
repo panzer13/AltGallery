@@ -2,7 +2,7 @@
   "name": "Doer",
   "subtitle": "Doer AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Doer",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
   "website": "https://github.com/moliango/doer",
   "tintColor": "#4080E0",
   "apps": [
@@ -12,20 +12,21 @@
       "developerName": "moliango",
       "subtitle": "A native iOS client for Linux.do",
       "localizedDescription": "A native iOS client for Linux.do — UIKit + Swift, no SwiftUI in the main app.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/home.png",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/detail.png",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/me.png"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/me.webp"
       ],
       "tintColor": "#4080E0",
+      "category": "social",
       "versions": [
         {
-          "version": "1.8.6",
-          "date": "2026-10-10",
-          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.5.3...v1.8.6",
-          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.6/doer-unsigned.ipa",
-          "size": 28095758,
+          "version": "1.8.8.1",
+          "date": "2026-11-17T09:01:54Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.8...v1.8.8.1",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
+          "size": 28504713,
           "minOSVersion": "15.0"
         }
       ]
@@ -34,14 +35,14 @@
   "news": [
     {
       "appID": "com.naine.doer",
-      "title": "Doer 1.8.6 · 10 Oct 2026",
-      "identifier": "Doer-release-v1.8.6",
-      "caption": "Doer 1.8.6 is available.",
-      "date": "2026-10-10T08:03:04Z",
+      "title": "Doer 1.8.8.1 · 17 Nov 2026",
+      "identifier": "Doer-release-v1.8.8.1",
+      "caption": "Doer 1.8.8.1 is available.",
+      "date": "2026-11-17T09:01:54Z",
       "tintColor": "#4080E0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/news.png",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/news.webp",
       "notify": true,
-      "url": "https://github.com/moliango/doer/releases/tag/v1.8.6"
+      "url": "https://github.com/moliango/doer/releases/tag/v1.8.8.1"
     }
   ]
 }

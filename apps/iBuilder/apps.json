@@ -1,0 +1,48 @@
+{
+  "name": "iBuilder",
+  "subtitle": "iBuilder AltStore source by AltGallery & AltGen",
+  "description": "Auto-updated AltStore source for iBuilder",
+  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
+  "website": "https://github.com/Absenti/iBuilder",
+  "tintColor": "#EFB15A",
+  "apps": [
+    {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "developerName": "Absenti",
+      "subtitle": "Switch games, built on your iPhone",
+      "localizedDescription": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game.\n\nNo game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/library.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/build.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/settings.webp"
+      ],
+      "tintColor": "#EFB15A",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "date": "2026-12-18T12:34:56Z",
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**New**\n- **Every version of a game on your NAS**: when a NAS holds several files of the same game (for example v0 and v1.4.1), the Library shows each one with its version. Before, only the first was shown, and picking the game could silently download the older file.\n- **Logs for early game crashes**: during the first 60 seconds of a game, the engine writes more details to the logs, to find why a game stops at startup.\n\n**Fixed**\n- **Games short of memory space on iOS (#56)**: a game that runs out of addresses keeps the memory region it really uses, and a very large shader image (over 4 GB, seen with Resident Evil 4) leaves room for the game's own memory. Ordinary games load as before.\n- **Missing shapes in some games**: a kind of polygon drawing (NVN type 9, seen with Pokémon Scarlet) is now drawn, and a time zone call no longer fills the log.\n\n**Do I have to rebuild my games?**\n- **From 0.2.3, 0.2.4 or 0.2.5**: no, a game already built should still start. The shader chain is the same (`802d58183c87`).\n- **Games exported as their own app**: export and install them again to get the fixes. They carry their own copy of the code.\n- **From 0.2.2 or older**: yes, once. Saves are kept.\n\nInstall it **over the current app, without deleting it**: deleting the app would also erase your games and saves.\n\n**Known limits**\n- Super Mario Odyssey (v0 and v1.4.1) was confirmed on an iPhone 15 Pro with a test build of the same engine. The Resident Evil 4 and Pokémon Scarlet fixes were tested on the Mac, not yet confirmed on a physical iPhone or iPad.\n- The first launch right after building a large game can stop with a memory error when the app runs without extended memory (for example in LiveContainer): close and reopen the app, then play.\n- This IPA was built on the maintainer's Mac (Xcode 27): the GitHub build job does not compile the app with the runner's Xcode 26.6 yet.\n\nAll the changes: #57.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
+          "size": 112614912,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "dev.ibuilder.app",
+      "title": "iBuilder 0.2.6 · 18 Dec 2026",
+      "identifier": "iBuilder-release-v0.2.6",
+      "caption": "iBuilder 0.2.6 is available.",
+      "date": "2026-12-18T12:34:56Z",
+      "tintColor": "#EFB15A",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Absenti/iBuilder/releases/tag/v0.2.6"
+    }
+  ]
+}

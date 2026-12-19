@@ -2,9 +2,9 @@
   "name": "AniBaka",
   "subtitle": "AniBaka AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for AniBaka",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.png",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
   "website": "https://github.com/AniBakaBaka/AniBaka",
-  "tintColor": "#0077B6",
+  "tintColor": "#60B0F0",
   "apps": [
     {
       "name": "AniBaka",
@@ -12,21 +12,22 @@
       "developerName": "AniBakaBaka",
       "subtitle": "跨平台番剧聚合、媒体播放与弹幕客户端",
       "localizedDescription": "AniBaka 是一个基于 Flutter 的跨平台番剧聚合与媒体播放客户端，支持多番剧源、弹幕、字幕、离线缓存与本地媒体库，并提供动漫实时超分辨率画质增强。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/home.png",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/detail.png",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/player.png"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/detail.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/player.webp"
       ],
-      "tintColor": "#0077B6",
+      "tintColor": "#60B0F0",
+      "category": "entertainment",
       "versions": [
         {
-          "version": "5.2.4",
-          "buildVersion": "1101",
-          "date": "2026-11-05",
-          "localizedDescription": "### 新增\r\n\r\n- Windows 新增 AnimeJaNai 实时超分：播放器底栏一键开关，可与 Anime4K、DLSS 叠加；支持 TensorRT / DirectML 后端自动选择，提供质量、均衡、性能三档与原版、Sharp1 两种模型，附细节锐化、亮度、对比度、饱和度、伽马调节及原画/超分同帧对比。\r\n- AnimeJaNai 可选 RIFE 补帧：支持 2×、3×、4× 倍率，提供完整（原分辨率处理）与快速（最高 540p 处理）两种方案。\r\n- 新增“画质设置”面板，整合 AnimeJaNai 与 DLSS 全部选项；播放器内长按增强按钮或进入“实验室”页面均可打开，运行状态、安装进度与诊断信息集中展示。\r\n- Windows 播放器底栏常显 Anime4K / AnimeJaNai / DLSS 开关，点按切换、长按进入画质设置，无需先在实验室开启。\r\n- 评论区改版：正文按 Markdown / BBCode 渲染，评论中的时间点自动识别为跳转链接，点击可seek到对应进度或指定集数；表情贴图正常显示，加载时改用骨架占位。\r\n\r\n### 优化\r\n\r\n- 更新优化内置源规则\r\n- DLSS 与 AnimeJaNai 运行库改由组织维护的 media-kit fork 统一打包，应用内不再捆绑原生桥接代码，减小安装体积。\r\n- 充分优化日志系统\r\n- 优化了一些小细节\r\n\r\n### 使用说明\r\n\r\n- AnimeJaNai 仅支持 Windows；首次启用需联网下载运行库与模型（补帧组件约 441 MiB），下载过程可取消，TensorRT 后端首次使用需编译引擎。\r\n- 后端设为“自动”时，支持的 NVIDIA 显卡优先使用 TensorRT，其余显卡使用 DirectML。\r\n- AnimeJaNai 模型按 CC BY-NC-SA 4.0 分发，仅限非商业用途。\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.3+1020...5.2.4+1101",
-          "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.4%2B1101/baka-5.2.4%2B1101-ios-unsigned.ipa",
-          "size": 23708307,
+          "version": "5.3.0",
+          "buildVersion": "261211",
+          "date": "2026-12-12T12:32:00Z",
+          "localizedDescription": "### 播放与选集\r\n\r\n- 修复片源倒序、缺集或穿插特别篇时，续播、上一集、下一集和 DLNA 投屏可能跳错集的问题。\r\n- 新增「切到后台时暂停播放」开关，默认开启。切到后台、切换剧集或关闭播放页时，都会保存当前进度。\r\n- 优化进度条拖动体验，拖动时预览目标位置，松手后跳转。短距离快进、快退或调整弹幕偏移后，弹幕会立即重新对时。\r\n- 修复快速连续选集时，较早的播放请求覆盖最后一次选择，或上一集的弹幕、片头片尾标注出现在当前集的问题。\r\n- 优化「一起看」的播放进度与房间状态同步。断线重连后恢复控制权限，聊天消息重复到达或中途漏收时会重新校准记录。\r\n\r\n### 追番与观看历史\r\n\r\n- 新增选集列表长按标记，可直接切换单集的「看过」状态。标记先保存在本机，已连接 Bangumi 时会同步到对应分集。（#44，@Yullieuli）\r\n- 单集看完的判定从 95% 调整为 90%。开启「播放完成自动点格子」后，达到该进度即可标记看过。（#44，@Yullieuli）\r\n- 优化播放页「追番」按钮，可直接选择想看、在看、看过、搁置或抛弃。修改后立即显示新状态，并保留原有评分、标签、短评和观看进度。（#44，@Yullieuli）\r\n- 优化追番列表，大量收藏可分页加载，剩余集数会结合本机标记和 Bangumi 进度计算。AniBaka 服务器暂时无法连接时，可查看上次缓存的收藏。（#44，@Yullieuli）\r\n- 修复 Bangumi 同步中断或返回不完整列表时可能误删收藏的问题。切换账号后，各账号的待同步修改分别保存。\r\n- 观看历史按番剧归并，可展开查看每一集的记录，也可按作品多选删除。切换播放源后，同一部番剧的记录仍可一起查看。（#44，@Yullieuli）\r\n\r\n### 搜索与播放源\r\n\r\n- 重做播放源选择面板，集中显示目标集数、搜索进度和可即播线路。多个来源指向同一视频地址时会合并展示，仍可手动选择来源与线路。\r\n- 优化自动换源。播放失败时先刷新当前地址，再尝试同一集的其他线路和匹配片源。手动选源优先，减少同名作品、不同季度之间的误匹配。\r\n- 聚合搜索现在会陆续显示各来源的结果。单个来源搜索失败时可直接重试，遇到站点验证时可在应用内打开验证页，完成后继续搜索。（#44，@Yullieuli）\r\n- 优化规则中心的订阅刷新与规则选择。同一规则出现在多个订阅中时，优先采用可下载的较新版本。\r\n\r\n### 下载与媒体库\r\n\r\n- 修复批量缓存可能选错集数或线路的问题。任务沿用提交时的选择，关闭选集面板或继续换源播放后，下载仍可在后台进行。\r\n- 优化 HLS 断点续传。重试时复用与当前播放列表匹配的已下载分片，修复部分按字节范围切片的视频下载不完整的问题。\r\n- 修复部分 HLS 片源预加载下一集时混用两集分片的问题。优化磁力链接与种子的边下边播，拖动进度时优先下载目标位置所需的数据。\r\n- 修复 WebDAV 目录名含空格、`#` 或 `?` 时可能无法打开的问题。目录读取失败可直接重试，空目录和没有可播放文件的目录会分别提示。\r\n\r\n### 平台与界面\r\n\r\n- Windows 首页新增「继续观看」，优先显示今日更新的番剧。点击可从上次位置续播，已看完当前集时可接着播放下一集。（#44，@Yullieuli）\r\n- Windows 播放器支持滚轮调节播放音量，全屏时鼠标静置会自动隐藏。倍速、画面、投屏和「一起看」统一使用侧边面板，手机竖屏时从底部打开。（#44，@Yullieuli）\r\n- 移除 Windows 实验室中的 DLSS 5 视频增强及其帧生成选项。修复 AnimeJaNai「同帧对比」期间切集后仍等待上一集画面的问题。\r\n- Android 新增 `gpu-next` 视频渲染选项，设备不兼容时自动回退到 `gpu`。\r\n- 优化 Android TV 遥控器操作，方向键可快进、快退，返回键逐层收起选集面板和播放控件。刷新登录二维码后旧码失效，关闭日志导出窗口时会结束临时分享。\r\n\r\n### 首页、社区与应用更新\r\n\r\n- 优化首页轮播、排行榜和长评论列表的加载与滚动，减少重复请求。切换标签页后保留浏览位置。\r\n- 修正更新时间表中深夜放送和跨日上线的归属，改善周日深夜与下周一交界处的剧集显示。\r\n- 修复社区评论连续点击时重复发送的问题。发送失败会保留草稿，发送期间新输入的文字也会保留。\r\n- 应用线路切换即时生效。番剧详情、放送表等公开接口暂时不可用时，会自动尝试备用线路。（#44，@Yullieuli）\r\n- 更新服务暂时不可用时，自动从 GitHub Releases 检查当前平台的版本。修复已安装最新版仍可能收到强制更新提示的问题。（#44，@Yullieuli）\r\n- 重整手机、桌面与 TV 共用的播放逻辑。\r\n## What's Changed\r\n* fix(player): 按集号定位剧集、支持长按标记看过，修复追番无响应 by @Yullieuli in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n## New Contributors\r\n* @Yullieuli made their first contribution in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.5+261113...5.3.0+261211",
+          "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
+          "size": 23663604,
           "minOSVersion": "13.0"
         }
       ]
@@ -35,14 +36,14 @@
   "news": [
     {
       "appID": "ani.baka",
-      "title": "AniBaka 5.2.4 · 05 Nov 2026",
-      "identifier": "AniBaka-release-5.2.4+1101",
-      "caption": "AniBaka 5.2.4 is available.",
-      "date": "2026-11-05T04:35:12Z",
-      "tintColor": "#0077B6",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/news.png",
+      "title": "AniBaka 5.3.0 · 12 Dec 2026",
+      "identifier": "AniBaka-release-5.3.0+261211",
+      "caption": "AniBaka 5.3.0 is available.",
+      "date": "2026-12-12T12:32:00Z",
+      "tintColor": "#60B0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/news.webp",
       "notify": true,
-      "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.2.4+1101"
+      "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.3.0+261211"
     }
   ]
 }

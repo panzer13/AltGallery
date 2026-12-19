@@ -10,23 +10,24 @@ repo = "ARMSX2/ARMSX2"
 name = "ARMSX2"
 subtitle = "ARMSX2 AltStore source by AltGallery & AltGen"
 description = "Auto-updated AltStore source for ARMSX2"
-icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.png"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp"
 website = "https://github.com/ARMSX2/ARMSX2"
-tint_color = "#3CAEFF"
+tint_color = "#20B0E0"
 
 [app]
 name = "ARMSX2"
 bundle_identifier = "com.armsx2.ios"
+category = "games"
 developer_name = "ARMSX2"
 subtitle = "PlayStation 2 emulator for ARM64"
 description = "A free and open-source PlayStation 2 (PS2) emulator based on PCSX2, with native ARM64 JIT recompilers. Play PS2 games on your phone, PC, or gaming handheld."
-icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.png"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp"
 screenshots = [
-  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/game.png",
-  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/list.png",
-  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/settings.png",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/game.webp",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/list.webp",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/settings.webp",
 ]
-tint_color = "#3CAEFF"
+tint_color = "#20B0E0"
 min_os_version = "17.0"
 
 [versions]
@@ -40,7 +41,7 @@ version_source = "ipa"
 [news]
 title_template = "{name} {version} · {date}"
 # shared promo image rendered by tools/render_news.py
-image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png"
+image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/news.webp"
 
 [output]
 path = "apps.json"

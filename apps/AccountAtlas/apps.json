@@ -1,0 +1,46 @@
+{
+  "name": "Account Atlas",
+  "subtitle": "Account Atlas AltStore source by AltGallery & AltGen",
+  "description": "Auto-updated AltStore source for Account Atlas",
+  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
+  "website": "https://github.com/Ckxkx/account-atlas",
+  "tintColor": "#0A84FF",
+  "apps": [
+    {
+      "name": "Account Atlas",
+      "bundleIdentifier": "dev.huichen.atlas",
+      "developerName": "Ckxkx",
+      "subtitle": "记录邮箱和手机号绑定的各类账号",
+      "localizedDescription": "记录每个邮箱、手机号注册或绑定了哪些网站和 App。支持卡包视图、关系图、隐私打码与可选的端到端加密同步，数据默认仅保存在本地。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/images/wallet.webp"
+      ],
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-18T08:16:07Z",
+          "localizedDescription": "## 更新内容\n\n- 3.0.1：iOS 切换深色/浅色不再黑屏（窗口底色只设在 App 自己的窗口，不再涂到系统的文字特效/键盘窗口；年报不再用 preferredColorScheme；截图失败时不再闪黑）；分享图与年报可直接保存到相册，iOS 分享的是图片本身（可存储图像），安卓年报分享图不再只有一个小点、分享带 ClipData；同步页可验证面容/指纹后查看并拷贝同步密码（iOS / 安卓）；安卓「我的」里外观、App 图标、重新锁定的菜单改在行右侧弹出。网页不变\n\n## 下载\n\n- **Atlas.apk**：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n- **Atlas.ipa**：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n- 网页版：https://huichen.dev/account-atlas/\n\n完整改动：https://github.com/Ckxkx/account-atlas/compare/v3.0...v3.0.1",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
+          "size": 8885860,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "dev.huichen.atlas",
+      "title": "Account Atlas 3.0.1 · 18 Dec 2026",
+      "identifier": "Account Atlas-release-v3.0.1",
+      "caption": "Account Atlas 3.0.1 is available.",
+      "date": "2026-12-18T08:16:07Z",
+      "tintColor": "#0A84FF",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Ckxkx/account-atlas/releases/tag/v3.0.1"
+    }
+  ]
+}

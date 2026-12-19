@@ -1,0 +1,28 @@
+# render_news.py config: uv run tools/render_news.py --out apps/Locus
+# Colors left unset are auto-derived: tint from config.toml, background as
+# a light shade of the icon's dominant color.
+
+name = "Locus"
+tagline = "iPhone location teleport"
+
+# Color notes — each key below controls one element of the image. All are
+# optional: unset keys are auto-derived. Shown values are the current result.
+[colors]
+
+# tint = "#E09050"  # NEW UPDATE badge + top-left glow (default: [app] tint_color)
+# tint_alt = "#E09050"  # bottom-right glow (default: [source] tint_color)
+# background = "#EBDFD6"  # gradient base (derived from icon dominant color)
+# bg_mid = "#F3ECE7"  # gradient mid stop (derived from background)
+# bg_dark = "#DECABB"  # gradient end stop (derived from background)
+# text_color = "#111111"  # app name (auto white/black)
+# tagline_color = "#BD8051"  # tagline text (derived from background)
+# The updated location mark splits teal and orange; use a deeper orange
+# for badge contrast and teal for the second glow.
+
+tint = "#C66A33"
+tint_alt = "#20A893"
+background = "#ECEDEF"
+bg_mid = "#F6F7F8"
+bg_dark = "#DBDDE0"
+text_color = "#111111"
+tagline_color = "#565A61"

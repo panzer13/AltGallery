@@ -1,0 +1,46 @@
+{
+  "name": "RyukSign",
+  "subtitle": "RyukSign AltStore source by AltGallery & AltGen",
+  "description": "Auto-updated AltStore source for RyukSign",
+  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
+  "website": "https://github.com/faroukbmiled/RyukSign",
+  "tintColor": "#7080F0",
+  "apps": [
+    {
+      "name": "RyukSign",
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "developerName": "faroukbmiled",
+      "subtitle": "On-device iOS app signer and installer",
+      "localizedDescription": "RyukSign is an on-device app signer and installer for iOS, derived from Feather (by claration). Sign and install apps with a .p12 / .mobileprovision pair, manage tweaks (.dylib/.deb/.framework/.bundle/.appex), transfer files over HTTP/WebDAV, and track app updates — entirely on-device.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/images/main.webp"
+      ],
+      "tintColor": "#7080F0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "date": "2026-12-15T21:48:57Z",
+          "localizedDescription": "## What's new in 4.5.0\n\n### New\n\n- Added Escape Scan to check apps and tweaks for sandbox escape code, manually or before signing\n- Added review for flagged apps in batches and auto sign, without stopping the queue\n- Added an Escape Scan allow list that matches files by contents, so same-named fakes are still caught\n- Added protection against the hotd0g sandbox escape\n- Added Replace Existing Tweaks to swap tweaks from an earlier sign\n- Added Keep Recent Downloads\n- Added Menu Items to hide optional long-press actions\n- Added install history with redownload, share and certificate details\n- Added Updates First sorting to the Library\n- Added search to Activity Logs\n\n### Improvements\n\n- Improved Block Sandbox Escape against stolen tokens, hard links, clones and inode lookups\n- Improved in-app notifications with a cleaner look and a countdown ring\n\n### Fixes\n\n- Fixed re-signing adding a second copy of the sandbox escape guard and file picker fix\n- Fixed the download overlay title wrapping onto two lines\n- Fixed Activity Logs closing right after opening\n- Fixed LocalDevVPN auto-connect on newer versions\n- Fixed LocalDevVPN opening Feather instead of RyukSign\n- Fixed a freeze when deleting other versions after a batch install\n- Fixed a double spinner when signing and Show Logs not opening\n\n\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.4.0...v4.5.0\n\n<sub>Built 2026-12-15 from [`f6f94b5`](https://github.com/faroukbmiled/RyukSign/commit/f6f94b5b80af0bb6c1d8effcd0144235e2185296)</sub>",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+          "size": 22798634,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "ryuk2.anoxclan.com",
+      "title": "RyukSign 4.5.0 · 15 Dec 2026",
+      "identifier": "RyukSign-release-v4.5.0",
+      "caption": "RyukSign 4.5.0 is available.",
+      "date": "2026-12-15T21:48:57Z",
+      "tintColor": "#7080F0",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/faroukbmiled/RyukSign/releases/tag/v4.5.0"
+    }
+  ]
+}

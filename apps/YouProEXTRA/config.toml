@@ -8,26 +8,26 @@ repo = "mrdrvt99/YouProEXTRA"
 name = "YouProEXTRA"
 subtitle = "YouProEXTRA AltStore source by AltGallery & AltGen"
 description = "Auto-updated AltStore source for YouProEXTRA"
-icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.png"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp"
 website = "https://github.com/mrdrvt99/YouProEXTRA"
-tint_color = "#FF0000"
+tint_color = "#F02030"
 
 [app]
 name = "YouProEXTRA"
 bundle_identifier = "com.google.ios.youtube"
+category = "entertainment"
 developer_name = "alibusut"
 subtitle = "YouTube mod with customizable tweaks"
 description = "YouPro mod of YouTube for iOS. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and a host of customizable tweaks."
-icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.png"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp"
 screenshots = [
-  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.jpg",
-  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.jpg",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.webp",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.webp",
 ]
-tint_color = "#FF0000"
+tint_color = "#F02030"
 min_os_version = "16.0"
 
 [versions]
-strip_v_prefix = true
 include_prereleases = false
 # asset_pattern is a regex (not glob): only match the flagship YouProExtra IPA,
 # excluding other builds like YTLite/YTKillerPlus/YTKACE/YouMod/DLTube.
@@ -40,7 +40,7 @@ version_source = "filename"
 [news]
 title_template = "{name} {version} · {date}"
 # shared promo image rendered by tools/render_news.py
-image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/news.png"
+image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/news.webp"
 
 [output]
 path = "apps.json"
